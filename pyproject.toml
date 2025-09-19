@@ -1,0 +1,18 @@
+[project]
+name = "course-secondproject"
+version = "0.0.1"
+description = "Stepic"
+authors = [
+    {name = "snail",email = "sgefsnkiospch908@gmail.com"}
+]
+requires-python = ">=3.13"
+dependencies = [
+    "django (>=5.2.6,<6.0.0)",
+    "black (>=25.9.0,<26.0.0)",
+    "isort (>=6.0.1,<7.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
